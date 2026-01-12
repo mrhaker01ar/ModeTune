@@ -1,0 +1,5 @@
+{
+  "name": "MoodTune AI",
+  "description": "An AI-powered music recommendation engine that finds songs based on deep emotional resonance and specific user prompts, going beyond simple genre matching.",
+  "requestFramePermissions": []
+}
